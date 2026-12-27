@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Report: hands and odds, checked", "type": "shell", "command": "make report", "group": { "kind": "build", "isDefault": true }, "problemMatcher": ["$gcc"] },
+    { "label": "Run tests", "type": "shell", "command": "make test", "group": { "kind": "test", "isDefault": true }, "problemMatcher": ["$gcc"] },
+    { "label": "All-in or fold with 10 big blinds", "type": "shell", "command": "make shove", "problemMatcher": [] },
+    { "label": "Regenerate figures", "type": "shell", "command": "make figures", "problemMatcher": [] }
+  ]
+}
